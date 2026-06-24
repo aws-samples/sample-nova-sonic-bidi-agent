@@ -26,14 +26,7 @@ Build a real-time voice AI assistant that manages AWS infrastructure using natur
 
 ## Architecture
 
-```
-Browser (React + Cloudscape UI)
-  ↕ WebSocket (SigV4 authenticated)
-AgentCore Runtime (FastAPI on port 8080)
-  ↕ BidiAgent (Nova Sonic bidirectional stream)
-  ↕ use_aws tool
-AWS APIs (EC2, SSM, Backup)
-```
+![Architecture Diagram](diagrams/architecture.png)
 
 A single `BidiAgent` handles the full pipeline — speech-to-text, reasoning, tool execution, and text-to-speech — in one bidirectional Nova Sonic stream. No multi-agent routing or orchestration complexity.
 
