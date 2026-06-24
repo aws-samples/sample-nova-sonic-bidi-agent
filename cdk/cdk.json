@@ -1,0 +1,14 @@
+{
+    "app": "python3 app.py",
+    "context": {
+        "environment": "dev",
+        "project_name": "voice-assistant",
+        "region": "us-east-1",
+        "alarm_sns_email": "",
+        "project_tag_key": "Project",
+        "project_tag_value": "voice-assistant",
+        "alarm_error_rate_threshold": 5,
+        "alarm_4xx_rate_threshold": 10,
+        "ecr_repo_name": "voice-assistant-backend"
+    }
+}
