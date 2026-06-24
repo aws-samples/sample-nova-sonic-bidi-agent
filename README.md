@@ -249,6 +249,12 @@ security issue.
 
 ---
 
+## Contributors
+
+- Aditya Ambati
+- Vakiri Guruprasad
+- T.V.R.L.Phani Kumar Dadi
+
 ## Contributing
 
 Contributions are welcome! Please see [CONTRIBUTING](CONTRIBUTING.md) for guidelines on how to submit bug reports, feature requests, and pull requests.
