@@ -254,6 +254,8 @@ security issue.
 - Aditya Ambati
 - Vakiri Guruprasad
 - T.V.R.L.Phani Kumar Dadi
+- Jagdish Komakula
+- Anand Krishna Varanasi
 
 ## Contributing
 
